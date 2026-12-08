@@ -4,16 +4,18 @@
 
 | ID | 状态 | 问题 | 证据 | 下一次测试 |
 |---|---|---|---|---|
-| E001 | active | 单数主语后的动词；动名词短语作主语 | Day 4–6；Day 12 A1/F2 正确，但 C 自由输出写 `test yourself is`、`keep a record ... is` | Day 13/15/19 间隔复测 |
-| E002 | active | 词形：easy/easily、accurate/accurately、repeat/repeated、effective/effectively | Day 1–5；Day 11/12 自由或编辑任务仍选错词性；Day 12 C 写 `is effectively` | Day 13/15/19 间隔复测 |
-| E003 | active | `make + object + adjective/base verb` 造成语义倒置 | Day 3–4 | 先用 `help + person + base verb`，后续再测试 make |
-| E004 | active | 冠词和复数：a learner、mistakes、an answer、a short record | Day 4–12；Day 12 B3 仍漏写 `a` | Day 13/15/19 间隔复测 |
-| E005 | active | 句子缺主语、从句或给定框架未补完整 | Day 6、Day 8、Day 11；Day 12 C 中例句结构失控 | Day 13/15/19 复测 |
-| E006 | active | 不自然搭配与逻辑：their English、during review、help someone correct | Day 7–12；Day 12 C 写 `help learners useless`、`pattern how to learn`、`progress of confidence` | Day 13/15/19 复测 |
-| E007 | active | 英文任务执行：语言、材料版本、指定连接词和句数 | Day 8–9；Day 12 C 要求 4 句，实际写 3 句 | Day 13/15/19 复测 |
-| E008 | reviewing | 比较结构：more + adjective + than + noun/gerund | Day 10–12；Day 12 A2 及 F1 最终正确 | Day 14/18 间隔复测 |
-| E009 | reviewing | 阅读否定逻辑：`not enough`、`sufficient`、`not completely useless` | Day 11 初答错误；Day 12 B5 分隔复测正确 | Day 14/18 间隔复测 |
-| E010 | active | 逗号连接两个完整句子（comma splice） | Day 11/12 多次出现；Day 12 C 再次用逗号连接完整意思 | Day 13/15/19 复测 |
+| E001 | active | 单数主语后的动词；动名词短语作主语 | Day 21 A2/C2 反馈重写已改为 `manager makes`、`teacher makes`，属于即时修正 | Day 22/24/28 复测 |
+| E002 | active | 词形：easy/easily、accurate/accurately、repeat/repeated、effective/effectively、consistent/consistently | Day 21 D 写 `Daily task is importantly`，系动词后词形错误 | Day 22/24/28 复测 |
+| E003 | reviewing | `make + object + adjective/base verb` 造成语义倒置 | Day 15 A4 正确改为 `improve my routine`，完成一次分隔受控复测 | Day 24 变式复测 |
+| E004 | active | 冠词和复数：a learner、mistakes、an answer、a short record | Day 21 A2/C2/D 的限定词错误已在反馈重写中修正；仍需分隔复测 | Day 22/24/28 复测 |
+| E005 | active | 句子缺主语、有限谓语或给定框架未补完整 | Day 21 C2 反馈重写已改为完整 `After ... changes` 从句，属于即时修正 | Day 22/24/28 复测 |
+| E006 | active | 不自然搭配与逻辑；动词搭配和并列形式 | Day 21 C1 把“回复消息”写成 `receiving`；D 写 `not important tasks` 和 `keep track of the study plan` | Day 22/24/28 复测 |
+| E007 | active | 英文任务执行：语言、材料版本、指定连接词、句数和字数 | Day 21 D 反馈重写达到 35 词、3 句和三个目标搭配；与参考版本相同，仍需独立复测 | Day 22/24/28 复测 |
+| E008 | reviewing | 比较结构：more + adjective + than + noun/gerund | Day 21 A1/C1/D 的比较骨架均正确，完成 P052 的第一次分隔复测 | Day 23/27 分隔复测 |
+| E009 | mastered | 阅读否定逻辑：`not enough`、`sufficient`、`not completely useless` | Day 12、Day 14、Day 20 在三篇阅读的 B5 分隔复测均正确 | 已掌握；后续抽查 |
+| E010 | active | 逗号连接两个完整句子（comma splice） | Day 21 D 反馈重写已消除逗号拼接，但与参考版本相同，仍需独立复测 | Day 22/24/28 复测 |
+| E011 | active | 阅读答案使用相关但不精确的信息 | Day 21 B1 与邮件工作相关，但没有回答“立即回复消息导致重要任务未完成”的因果；已给参考答案，不要求重写 | Day 22/24/28 自然复测 |
+| E012 | mastered | 第一人称代词 `I` 的大写 | Day 14、Day 16、Day 20 的分隔输出均正确，且 Day 20 来自自由短输出 | 已掌握；后续抽查 |
 
 ## 已掌握搭配
 
@@ -22,6 +24,14 @@
 - express an opinion
 - develop a habit
 
+## 固定搭配专项联动
+
+- 完整清单和专项状态见 [固定搭配复习库](collocation-bank.md)。
+- P052 已完成 Day 21 的 `+1`，保持 `spaced`；继续 Day 23/27。
+- P049 在 Day 21 A/C/D 初答均未形成完整正确使用；反馈重写已修正，但属于提示后答案，仍作为当前唯一 `intensive`。
+- P048 在 Day 21 A/C/D 均保留结构，但 D 的宾语不自然；保持 `triggered`。
+- 每天复习 3 个旧搭配，但只允许 1 个处于 `intensive`；不引入新搭配。
+
 ## 间隔复习队列
 
 复习日按“已完成的学习日”计算，不按自然日期计算。答错后，该项目从新的错误日重新进入 `+1 / +3 / +7` 队列；只有三次分隔复习均正确才可标记为 `mastered`。
@@ -29,12 +39,23 @@
 | 计划学习日 | 复习项目 | 目的 | 状态 |
 |---|---|---|---|
 | Day 11 | E001、E002、E004、E005、E006、E008、E009、E010 | A/B/C 与即时重写 | 学习日完成；引导重写已修正 E002/E004/E005/E008，E006/E010 等待两句修正 |
-| Day 12 | E001、E002、E004、E005、E006、E007、E008、E009、E010 | Day 11 后 `+1` 综合编辑、阅读和短段输出 | E008/E009 完成分隔复测；E001/E002/E005/E006/E007/E010 在 C 自由输出中未通过；E004 待后续复测 |
-| Day 13 | E001、E002、E004、E005、E006、E007、E010 | Day 12 后 `+1`，并复测 4 句任务执行 | 待安排 |
-| Day 14 | E003、E008、E009 | 后续间隔复测；辨析 `make` 与 `help` | 待安排 |
-| Day 15 | E001、E002、E004、E005、E006、E007、E010 | Day 12 后 `+3` 综合复测 | 待安排 |
-| Day 18 | E008、E009 | 后续间隔复测 | 待 Day 14 结果确认 |
-| Day 19 | E001、E002、E004、E005、E006、E007、E010 | Day 12 后 `+7` 综合复测 | 待 Day 13/15 结果确认 |
+| Day 12 | E001、E002、E004、E005、E006、E007、E008、E009、E010 | Day 11 后 `+1` 综合编辑、阅读和短段输出 | E008/E009 完成分隔复测；反馈闭环即时修正 E001/E002/E004/E005/E007/E010；E006 并列和搭配仍待 Day 13 复测 |
+| Day 13 | E001、E002、E004、E005、E006、E007、E010 | Day 12 后 `+1`，并复测 4 句任务执行 | A–D 已提交；反馈重写即时修正 E002/E005/E007/E010/E012，E006 仍有搭配问题；所有失败项目按 Day 13 重置 |
+| Day 14 | E001–E012 | Day 13 错误后的 `+1`，并继续既有间隔复测 | 已完成；E009/E011/E012 通过，E001–E008/E010 失败并重置 |
+| Day 15 | E001、E002、E003、E004、E005、E006、E007、E008、E010、E011 | Day 14 后 `+1` 及阅读精度复测 | 已完成：E001/E003 通过；E002/E004/E005/E006/E007/E008/E010/E011 失败 |
+| Day 16 | E001、E002、E004、E005、E006、E007、E008、E010、E011、E012 | Day 15 失败后的 `+1`；E012 既有复测 | 已完成：E010/E012 通过；E001/E002/E004/E005/E006/E007/E008/E011 失败 |
+| Day 17 | P052（E006/E008/E011）；其他到期项延期 | 固定搭配单项强化；一次只处理一个目标 | 已完成并闭环；P052 转入 `spaced` |
+| Day 18 | P052 `+1`；E009/E010 延期 | P052 无答案变式复测，保持单一目标 | 已完成；复测失败，P052 返回 `intensive` |
+| Day 19 | P052 主攻；P049、P048 轻量复习；其他到期项延期 | 三个旧搭配分别复习和判定 | 已完成；P052/P049 失败，P048 结构 4/4 |
+| Day 20 | P052 主攻；P049、P048 轻量复习；E009/E012 分隔抽查 | 标准学习日恢复阅读和短输出 | 已完成；P052 转为 `spaced`，P049/P048 保持 `triggered`，E009/E012 达到 `mastered` |
+| Day 21 | P052 `+1`、E001/E002/E004/E005/E006/E007/E008/E011；P049/P048 轻量复习 | Day 20 后第一次分隔复测；三个搭配继续独立判定 | 已完成；P052 `+1` 通过，P049 转为 `intensive`，P048 保持 `triggered` |
+| Day 22 | P049 主攻；E001/E002/E004/E005/E006/E007/E010/E011；P048 轻量复习 | Day 21 失败后的 `+1` 及既有延期项目 | 待完成 |
+| Day 23 | P052 `+3`；其他到期项按负荷延期 | P052 第二次分隔变式复测 | 待完成 |
+| Day 24 | P049、E001/E002/E004/E005/E006/E007/E010/E011 | Day 21 失败后的 `+3` 变式复测 | 待完成 |
+| Day 25 | 其他延期项目 | 按最新专项状态安排 | 待完成 |
+| Day 26 | 其他延期项目 | 按最新专项状态安排 | 待完成 |
+| Day 27 | P052 `+7` | P052 最后一次分隔变式复测 | 待完成 |
+| Day 28 | P049、E001/E002/E004/E005/E006/E007/E010/E011 | Day 21 失败后的 `+7` 变式复测 | 待完成 |
 
 每次批改后必须更新本队列；尚未提交的任务不能记作正确或完成。
 
